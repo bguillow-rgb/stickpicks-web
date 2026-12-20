@@ -1,0 +1,8 @@
+
+# Secrets (GitHub security audit 2026-12-20)
+.env*
+!.env.example
+.secrets/
+*.p8
+*.pem
+token*.json
